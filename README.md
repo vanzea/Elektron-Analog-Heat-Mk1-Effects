@@ -91,6 +91,7 @@ Measured on one Heat, average/peak of the time available for each audio block:
 
 ## Credits and licence
 
+- Made by [Jeroen van Zutphen](https://github.com/vanzea): idea, sound choices and testing on the hardware. The code was written with Claude
 - [Analog Meat](https://github.com/hillbillypolenta/analog-meat) by hillbillypolenta, for the Analog Heat +FX, was the example for this project
 - [elektron-firmware-tool](https://github.com/mischa85/elektron-firmware-tool) by Marcel Bierling unpacks and packs the OS file
 
